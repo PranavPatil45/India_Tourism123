@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Discover Incredible India</title>
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.mi
+n.css"
+    />
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+        background-color: rgb(252, 248, 243);
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+      }
+      header {
+        background-color: #1a2238;
+        color: #e5b181;
+        padding: 30px 20px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+      .gallery {
+        display: flex;
+        justify-content: center;
+        gap: 15px;
+        margin-top: 20px;
+        padding: 0%;
+      }
+      nav a {
+        color: #e5b181;
+        text-decoration: none;
+        margin: 0 10px;
+      }
+      #boxin {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      #box {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+      }
+      nav a:hover {
+        color: #ee8422;
+        text-decoration: underline;
+      }
+      nav a:not(:last-child)::after {
+        content: "|";
+        margin-left: 10px;
+      }
+      .section {
+        max-width: 8000px;
+        width: 1100px;
+        margin: 30px auto;
+        background-color: #941b0c;
+        padding: 25px;
+        border-radius: 8px;
+        box-shadow: 2px 0 15px rgb(44, 19, 12);
+      }
+      #tagline {
+        text-align: center;
+        color: rgb(255, 255, 255);
+        font-size: 2em;
+        font-weight: bold;
+      }
+      .gallery img {
+        height: 220px;
+        object-fit: cover;
+        border-radius: 10px;
+        box-shadow: 0 0 8px rgb(61, 18, 7);
+      }
+      footer {
+        background-color: #bc4749;
+        color: #333533;
+        text-align: center;
+        padding: 18px;
+      }
+      footer p {
+        margin: 0;
+        font-size: 14px;
+      }
+      .icons a {
+        margin: 0 10px;
+        color: rgb(0, 0, 0);
+        text-decoration: none;
+        font-size: 1.2rem;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div id="box">
+        <div id="boxin">
+          <img
+            src="https://uttarakhandtourism.gov.in/assets/media/UTDB_media_1736325021Kedarnath_Temple.jpg"
+            alt="Kedarnath Temple"
+            style="width: 80px; border-radius: 50%; height: 80px; margin: 10px"
+          />
+          <h1>DISCOVER INCREDIBLE INDIA</h1>
+        </div>
+        <nav style="word-spacing: 20px; margin-top: 10px">
+          <a href="#home">Home</a>
+          <a href="#places">Places</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+    <section class="section" id="about">
+      <h2 id="tagline">Incredible India: Where Every Mile Tells a Story</h2>
+    </section>
+    <section class="section" id="places">
+      <h2 style="text-align: center">One Country, a Thousand Worlds</h2>
+      <div class="gallery">
+        <img
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHw98E-GTFLuzEXeQC_asNL6fHhu8_pM8Yyg&s"
+          alt="Hampi Ruins"
+        />
+        <img
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEXpQ_htDK8I0ApCT30DTqLxwd50bjxSf4Nw&s"
+          alt="GATEWAY OF INDIA"
+        />
+        <img
+          src="https://d18x2uyjeekruj.cloudfront.net/wp-content/uploads/2023/08/red-fort.jpg"
+          alt="RED FORT"
+        />
+      </div>
+    </section>
+    <footer>
+      <div class="footer-content">
+        <p>© Copyright 2026 Pranav Patil</p>
+        <div class="icons">
+          <a href="https://www.youtube.com/" target="_blank"
+            ><i class="fa-brands fa-youtube"></i
+          ></a>
+          <a href="https://www.instagram.com/" target="_blank"
+            ><i class="fa-brands fa-instagram"></i
+          ></a>
+          <a href="https://x.com/" target="_blank"
+            ><i class="fa-brands fa-x-twitter"></i
+          ></a>
+          <a href="#">Privacy</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
